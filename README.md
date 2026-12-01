@@ -58,6 +58,7 @@ up since 2021 · 7 public repos
 ![JetBrains](https://img.shields.io/badge/JetBrains-00E5FF?style=for-the-badge&logo=jetbrains&logoColor=black)
 ![PyCharm](https://img.shields.io/badge/PyCharm-B026FF?style=for-the-badge&logo=pycharm&logoColor=white)
 ![WebStorm](https://img.shields.io/badge/WebStorm-FF2E97?style=for-the-badge&logo=webstorm&logoColor=black)
+
 ---
 
 ## `03 // FEATURED_PROJECTS`
@@ -89,30 +90,40 @@ up since 2021 · 7 public repos
 
 <p align="center">
   <a href="https://github.com/radioactive4368">
-    <img src="https://github-stats-extended.vercel.app/api?username=radioactive4368&show_icons=true&theme=default&hide_border=true&rank_icon=github&title_color=A855F7&icon_color=FF2E97&text_color=24292f&bg_color=ffffff#gh-light-mode-only" alt="radioactive4368's GitHub stats" width="48%" />
-    <img src="https://github-stats-extended.vercel.app/api?username=radioactive4368&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&title_color=A855F7&icon_color=FF2E97&text_color=c9d1d9&bg_color=0D1117#gh-dark-mode-only" alt="radioactive4368's GitHub stats" width="48%" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=radioactive4368&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&title_color=A855F7&icon_color=FF2E97&text_color=c9d1d9&bg_color=0D1117">
+      <img src="https://github-stats-extended.vercel.app/api?username=radioactive4368&show_icons=true&theme=default&hide_border=true&rank_icon=github&title_color=A855F7&icon_color=FF2E97&text_color=24292f&bg_color=ffffff" alt="radioactive4368's GitHub stats" width="48%" />
+    </picture>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=radioactive4368&layout=compact&theme=github_dark&hide_border=true&langs_count=8&title_color=A855F7&text_color=c9d1d9&bg_color=0D1117">
+      <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=radioactive4368&layout=compact&theme=default&hide_border=true&langs_count=8&title_color=A855F7&text_color=24292f&bg_color=ffffff" alt="Top Languages" width="48%" />
+    </picture>
   </a>
-  <a href="https://github.com/radioactive4368">
-    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=radioactive4368&layout=compact&theme=default&hide_border=true&langs_count=8&title_color=A855F7&text_color=24292f&bg_color=ffffff#gh-light-mode-only" alt="Top Languages" width="48%" />
-    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=radioactive4368&layout=compact&theme=github_dark&hide_border=true&langs_count=8&title_color=A855F7&text_color=c9d1d9&bg_color=0D1117#gh-dark-mode-only" alt="Top Languages" width="48%" />
-  </a>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=radioactive4368&hide_border=true&background=ffffff&ring=B026FF&fire=FF2E97&currStreakNum=7C3AED&currStreakLabel=A855F7&sideNums=24292f&sideLabels=A855F7&dates=57606a#gh-light-mode-only" alt="GitHub Streak" width="97%" />
-  <img src="https://streak-stats.demolab.com/?user=radioactive4368&hide_border=true&background=0D1117&ring=B026FF&fire=FF2E97&currStreakNum=00E5FF&currStreakLabel=A855F7&sideNums=c9d1d9&sideLabels=A855F7&dates=8b949e#gh-dark-mode-only" alt="GitHub Streak" width="97%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=radioactive4368&hide_border=true&background=0D1117&ring=B026FF&fire=FF2E97&currStreakNum=00E5FF&currStreakLabel=A855F7&sideNums=c9d1d9&sideLabels=A855F7&dates=8b949e">
+    <img src="https://streak-stats.demolab.com/?user=radioactive4368&hide_border=true&background=ffffff&ring=B026FF&fire=FF2E97&currStreakNum=7C3AED&currStreakLabel=A855F7&sideNums=24292f&sideLabels=A855F7&dates=57606a" alt="GitHub Streak" width="97%" />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=radioactive4368&theme=default#gh-light-mode-only" alt="Contribution and language summary" width="97%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=radioactive4368&theme=github_dark#gh-dark-mode-only" alt="Contribution and language summary" width="97%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=radioactive4368&theme=github_dark">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=radioactive4368&theme=default" alt="Contribution and language summary" width="97%" />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=radioactive4368&theme=default#gh-light-mode-only" alt="Repositories per language" width="48%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=radioactive4368&theme=github_dark#gh-dark-mode-only" alt="Repositories per language" width="48%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=radioactive4368&theme=default&utcOffset=-8#gh-light-mode-only" alt="Productive time of day" width="48%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=radioactive4368&theme=github_dark&utcOffset=-8#gh-dark-mode-only" alt="Productive time of day" width="48%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=radioactive4368&theme=github_dark">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=radioactive4368&theme=default" alt="Repositories per language" width="48%" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=radioactive4368&theme=github_dark&utcOffset=-8">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=radioactive4368&theme=default&utcOffset=-8" alt="Productive time of day" width="48%" />
+  </picture>
 </p>
 
 ---
@@ -122,7 +133,6 @@ up since 2021 · 7 public repos
 <p align="center">
   <img src="heatmap.svg" alt="Contribution heatmap" width="100%" />
 </p>
-
 
 ---
 
