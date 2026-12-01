@@ -122,7 +122,7 @@ up since 2021 · 7 public repos
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=radioactive4368&theme=github_dark&utcOffset=-8">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=radioactive4368&theme=default&utcOffset=-8" alt="Productive time of day" width="48%" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=radioactive4368&theme=default&utcOffset=0" alt="Productive time of day" width="48%" />
   </picture>
 </p>
 
